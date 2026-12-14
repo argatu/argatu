@@ -15,4 +15,4 @@ I value straightforward solutions, maintainable code, and systems that are relia
 * **Frontend:** Vue · Nuxt · React · Next · JavaScript · TypeScript · TailwindCSS
 * **Backend:** PHP · Laravel · Go · REST · GraphQL · Microservices
 * **Infrastructure:** PostgreSQL · MySQL · Redis · RabbitMQ
-* **DevOps & Tools:** Docker · Kubernetes · AWS · CI/CD · GitHub
+* **DevOps & Tools:** Docker · Kubernetes · Helm · AWS · CI/CD · GitHub
